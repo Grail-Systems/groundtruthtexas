@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://groundtruthtexas.org/sitemap.xml
