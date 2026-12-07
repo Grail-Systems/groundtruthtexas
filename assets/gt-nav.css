@@ -1,0 +1,4 @@
+/* The Ground Truth Texas menu, for pages that do not load the county-page styles */
+nav.top{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;font-size:.92rem;margin:0 0 .6rem}
+nav.top a:not(.brand){color:var(--muted,var(--gt-dim,#56605A));font-weight:600}
+nav.top a.brand{text-decoration:none}
