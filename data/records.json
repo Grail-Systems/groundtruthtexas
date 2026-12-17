@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-30",
+  "updated": "2026-12-17",
   "requests": [
     {
       "agency": "City of Lufkin",
@@ -85,6 +85,18 @@
         {
           "date": "2026-10-30",
           "text": "ETLC asked the City for an exhibit missing from the released 2009 water system purchase contract, plus related records on the contract's water supply terms, and asked that anything outside this request be treated as a new request."
+        },
+        {
+          "date": "2026-11-02",
+          "text": "The City said it could not locate one exhibit to the 2009 Water Addendum, has no policy on use of City letterhead, and does not search officials' private email itself but asks them to search and provide responsive records. ETLC's follow-up questions became a new request, CRR-2026-362."
+        },
+        {
+          "date": "2026-11-04",
+          "text": "ETLC asked the City for a written statement of the time spent on this request, because the City's charges included labor (Gov't Code 552.261(b))."
+        },
+        {
+          "date": "2026-11-15",
+          "text": "The City said its written statements of staff time were included in the Oct. 13 cost estimate invoices."
         }
       ],
       "waiting": "The Attorney General's ruling on the withheld records, due by about mid-December 2026, and the rest of the City's release.",
@@ -107,8 +119,8 @@
       "agency": "City of Lufkin",
       "number": "CRR-2026-316",
       "filed": "2026-09-25",
-      "status": "Paid in full; waiting on records",
-      "state": "waiting",
+      "status": "Records released Oct. 28; five items still missing",
+      "state": "partial",
       "asked": "The City's water system records: an inventory of City wells with production and water-level records since 2016; water and wastewater capacity and demand since 2021; water, wastewater and capital plans; any study of serving a data center or other large industrial water user; any will-serve letter or capacity reservation for the companies; how the City would supply and charge for that water at the former mill; and the City's 2009 purchase of the mill's water system.",
       "events": [
         {
@@ -136,28 +148,54 @@
           "text": "ETLC paid the revised charge of $94.50 at the City Secretary's Office. The request is paid in full."
         },
         {
+          "date": "2026-10-28",
+          "text": "The City marked the request completed and posted 1,054 pages of records in its online records portal."
+        },
+        {
           "date": "2026-10-29",
           "text": "The City told the Attorney General it is not asking for a ruling on this request."
         },
         {
           "date": "2026-10-30",
           "text": "ETLC asked the City to release the records or say when to expect them."
+        },
+        {
+          "date": "2026-10-31",
+          "text": "ETLC told the City that five items from the narrowed request were not in the release and asked for those records or written confirmation that none exist."
+        },
+        {
+          "date": "2026-10-30",
+          "text": "The City released the records in its portal."
+        },
+        {
+          "date": "2026-11-02",
+          "text": "The City answered ETLC's follow-up: no water or wastewater master plan beyond the conservation and drought contingency plans; no capacity or impact studies for data centers or large industrial users; no will-serve letters besides the Sept. 25, 2025 Amp Z letter. It sent historical water usage records for the mill (1976-1998) and the December 2008 CDM water rights report. It could not locate Exhibit B (the permits) to the 2009 groundwater bill of sale."
+        },
+        {
+          "date": "2026-11-04",
+          "text": "ETLC asked the City for a written statement of the time spent on this request, because the City's charges included labor (Gov't Code 552.261(b))."
+        },
+        {
+          "date": "2026-11-15",
+          "text": "The City said its written statements of staff time were included in the Oct. 13 cost estimate invoices."
         }
       ],
-      "waiting": "The records. The City says this request does not need an Attorney General ruling.",
-      "clock": {
-        "start": "2026-10-28",
-        "kind": "expected",
-        "start_note": "ETLC paid in full"
-      },
+      "waiting": "ETLC is reviewing the City's answers.",
       "found": [
-        "Nothing yet. The request is paid in full, and the City says it does not need an Attorney General ruling, so the records should come next."
+        "The City released 1,054 pages on Oct. 28: City well inventories and water-level reports, the records of the City's 2009 purchase of the mill's water system, and an affidavit by Kevin Gee with the City's water demand forecast through 2046.",
+        "The release contains no capacity analysis, engineering study or impact study of serving a data center, and no will-serve letter for one.",
+        "The full release is below and in the searchable documents library, with personal phone numbers and email addresses blacked out."
       ],
       "documents": [
         {
           "href": "docs/lufkin_ag_request_2026-10-09.pdf",
           "title": "The City’s Oct. 9 letter asking the Attorney General to let it withhold records",
           "pages": 6
+        },
+        {
+          "href": "records/crr-2026-316/2026-10-28_city-of-lufkin-water-records.pdf",
+          "title": "The City’s Oct. 28 release: water system records (personal contact details redacted)",
+          "pages": 1054
         }
       ]
     },
@@ -199,8 +237,8 @@
       "agency": "Pineywoods Groundwater Conservation District",
       "number": "",
       "filed": "2026-09-18",
-      "status": "Partly answered",
-      "state": "partial",
+      "status": "Answered Nov. 23",
+      "state": "done",
       "asked": "Well permit applications for Amp Z, Verdant Industries or anyone seeking groundwater at the former Southland Paper Mill site; correspondence with those companies since 2024; any well application in Angelina County since 2024 for more than 25,000 gallons a day; and board agendas and minutes discussing them.",
       "events": [
         {
@@ -222,9 +260,37 @@
         {
           "date": "2026-10-30",
           "text": "The District said it will try to finish all of ETLC's requests by Nov. 9 and asked for one list of the records still needed. ETLC sent it the same day: the WattBridge applications and any records of its 1.5-billion-gallon request, and the Hudson Water Supply well records."
+        },
+        {
+          "date": "2026-11-03",
+          "text": "The District said it is struggling to meet Nov. 9 because of unexpected public comments for its Nov. 9 rules hearing, and that records may come a piece at a time because its email cannot send large or multiple attachments. ETLC replied the same day asking for whatever is ready now, offering a zip file, a share link or smaller emails, and promising to confirm receipt by file name."
+        },
+        {
+          "date": "2026-11-10",
+          "text": "The District's Nov. 9 date passed with no records sent. ETLC sent a written past-due notice asking for the records, or a written date and hour they will be available, by Nov. 13, and said it will file a complaint with the Nacogdoches County prosecutor under Gov't Code 552.3215 if nothing comes."
+        },
+        {
+          "date": "2026-11-10",
+          "text": "No records arrived by Nov. 9. ETLC sent a written past-due notice asking for everything ready by end of day Nov. 13, and for anything not ready, a written date and hour under Gov't Code 552.221. The District replied the same day that it will send as much as it can by Nov. 13 and say when to expect the rest. ETLC confirmed it will expect the records by Nov. 13 and asked the District to confirm the notice was shared with its Board."
+        },
+        {
+          "date": "2026-11-10",
+          "text": "The District said it has shared ETLC's past-due notice with its Board of Directors."
+        },
+        {
+          "date": "2026-11-18",
+          "text": "ETLC wrote that no records or written date had arrived after the District's Nov. 10 promise to send what it could by Nov. 13. ETLC set a final date of Nov. 25 to send the records or certify a date and hour for each, and said it will file a complaint under Gov't Code 552.3215 if neither arrives."
+        },
+        {
+          "date": "2026-11-23",
+          "text": "The District sent 35 files: permits A0046-A0048 issued to Paluxy LandCo for three wells at 3641 Ben Dunn Road (13 million gallons a year combined), the application and email records for that site, the original WattBridge applications, the Feb. 10, 2025 board agenda and minutes, and District well and pumping data. ETLC is reviewing what is still missing."
+        },
+        {
+          "date": "2026-11-23",
+          "text": "The District sent the remaining records and answered every open item in writing, including that the 2026 WattBridge request was handled by phone with nothing written, and that no call logs or site-visit notes exist. Its general manager wrote: \"I think we have everything covered.\""
         }
       ],
-      "waiting": "The rest of the records, including information on the Hudson well. The District expects to send them by Nov. 9.",
+      "waiting": "",
       "clock": {
         "start": "2026-10-22",
         "kind": "expected",
@@ -243,8 +309,8 @@
       "agency": "Pineywoods Groundwater Conservation District",
       "number": "",
       "filed": "2026-09-25",
-      "status": "Partly answered",
-      "state": "partial",
+      "status": "Answered Nov. 23",
+      "state": "done",
       "asked": "District rules and management plan; well permits and applications for wells on or serving either site; production records; any permit to export groundwater; board minutes and agendas mentioning data centers or the companies; and correspondence with the companies.",
       "events": [
         {
@@ -266,9 +332,41 @@
         {
           "date": "2026-10-30",
           "text": "The District said it will try to finish this request by Nov. 9 as well. ETLC sent a combined list of the records still needed and dropped the management plan, which the District has posted online."
+        },
+        {
+          "date": "2026-11-03",
+          "text": "The District said this request may not be in its next batch of records. ETLC replied that the request is past its legal deadline and that it is holding Nov. 9 as the final date."
+        },
+        {
+          "date": "2026-11-10",
+          "text": "The District's Nov. 9 date passed with no records sent. ETLC sent a written past-due notice asking for the records, or a written date and hour they will be available, by Nov. 13, and said it will file a complaint with the Nacogdoches County prosecutor under Gov't Code 552.3215 if nothing comes."
+        },
+        {
+          "date": "2026-11-10",
+          "text": "No records arrived by Nov. 9. ETLC sent a written past-due notice asking for everything ready by end of day Nov. 13, and for anything not ready, a written date and hour under Gov't Code 552.221. The District replied the same day that it will send as much as it can by Nov. 13 and say when to expect the rest. ETLC confirmed it will expect the records by Nov. 13 and asked the District to confirm the notice was shared with its Board."
+        },
+        {
+          "date": "2026-11-10",
+          "text": "The District said it has shared ETLC's past-due notice with its Board of Directors."
+        },
+        {
+          "date": "2026-11-18",
+          "text": "ETLC wrote that no records or written date had arrived after the District's Nov. 10 promise to send what it could by Nov. 13. ETLC set a final date of Nov. 25 to send the records or certify a date and hour for each, and said it will file a complaint under Gov't Code 552.3215 if neither arrives."
+        },
+        {
+          "date": "2026-11-20",
+          "text": "The City of Lufkin had logged a copy of the Pineywoods request in its own records portal as CRR-2026-318. The City's portal shows CRR-2026-318 as Cancelled with no documents, because the City does not hold these records. This request is tracked here, with Pineywoods Groundwater Conservation District."
+        },
+        {
+          "date": "2026-11-23",
+          "text": "The District sent 35 files: permits A0046-A0048 issued to Paluxy LandCo for three wells at 3641 Ben Dunn Road (13 million gallons a year combined), the application and email records for that site, the original WattBridge applications, the Feb. 10, 2025 board agenda and minutes, and District well and pumping data. ETLC is reviewing what is still missing."
+        },
+        {
+          "date": "2026-11-23",
+          "text": "The District sent the remaining records and answered every open item in writing, including that the 2026 WattBridge request was handled by phone with nothing written, and that no call logs or site-visit notes exist. Its general manager wrote: \"I think we have everything covered.\""
         }
       ],
-      "waiting": "The remaining well, permit and correspondence records. The District expects to send them by Nov. 9.",
+      "waiting": "",
       "clock": {
         "start": "2026-10-12",
         "kind": "legal",
@@ -284,9 +382,9 @@
       "agency": "Angelina County",
       "number": "",
       "filed": "2026-09-25",
-      "status": "Records received",
+      "status": "Answered by most offices; Precinct 1 says its records went to the Attorney General with the Judge's",
       "state": "done",
-      "asked": "Any road use agreement with the companies; tax abatement applications, drafts and reinvestment zone records for either site, including the Long Leaf Generating LLC abatement approved in May 2025; Resolution 010-26; county permits for either site; records of the Oncor easement to Exacore LLC filed May 13, 2025; correspondence with the companies; records of the Nov. 7, 2025 meeting; and letters of support.",
+      "asked": "Records about the data center projects: road use agreements, tax abatement and reinvestment zone records, county permits, correspondence with the companies, meeting records and letters of support.",
       "events": [
         {
           "date": "2026-09-25",
@@ -299,6 +397,26 @@
         {
           "date": "2026-10-02",
           "text": "Commissioner Kermit Kennedy (Precinct 2) also forwarded records."
+        },
+        {
+          "date": "2026-11-20",
+          "text": "The City of Lufkin had logged a copy of the Angelina County request in its own records portal as CRR-2026-317. The City's portal shows CRR-2026-317 as Cancelled with no documents, because the City does not hold these records. This request is tracked here, with Angelina County."
+        },
+        {
+          "date": "2026-12-06",
+          "text": "ETLC wrote Commissioners Sprinkle, Berry and Jeffrey and the County Attorney directly, asking each office for the same records."
+        },
+        {
+          "date": "2026-12-06",
+          "text": "County Attorney: his office has no responsive records."
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Commissioner Jeffrey (Precinct 4): no record."
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Commissioner Berry: no records. Commissioner Sprinkle (Precinct 1): his records were included with Judge Wright's and sent to the Attorney General for an opinion. Asked which letter covered them, he said the Dec. 3 letter is the only one he knows of."
         }
       ],
       "waiting": "Nothing further. ETLC is reviewing the County's records.",
@@ -328,6 +446,14 @@
           "text": "The City released records: the Data Center FAQ email sent to Planning and Zoning commissioners on Feb. 9, commission agendas and minutes, the bylaws, the Feb. 23 sign-in sheet, and audio recordings of the Feb. 9 and Feb. 23 meetings.",
           "link": "audio.html",
           "link_text": "Listen to the recordings"
+        },
+        {
+          "date": "2026-11-02",
+          "text": "ETLC asked the City to produce the Feb. 9, 2026 sign-in sheet, which the request named but the release did not include, or to state in writing that it no longer exists and under what retention schedule."
+        },
+        {
+          "date": "2026-11-16",
+          "text": "The City wrote that the Planning and Zoning Department has no sign-in sheet for the Feb. 9, 2026 meeting, possibly because nobody signed it."
         },
         {
           "date": "2026-11-24",
@@ -378,27 +504,864 @@
       ]
     },
     {
+      "agency": "Texas Water Development Board",
+      "number": "PIR-2026-324",
+      "filed": "2026-11-02",
+      "status": "Released Nov. 24; ETLC read all 24 files Nov. 25",
+      "state": "done",
+      "asked": "The City of Lufkin's 2026 water supply grant application, including the Form 0208 affidavit signed by the City Manager; TWDB correspondence with the City about it; and TWDB's review, scoring and funding recommendation.",
+      "events": [
+        {
+          "date": "2026-10-31",
+          "text": "Request emailed to TWDB."
+        },
+        {
+          "date": "2026-11-02",
+          "text": "TWDB entered the request in its portal as PIR-2026-324. ETLC agreed to redactions under mandatory exceptions and declined redactions under discretionary exceptions."
+        },
+        {
+          "date": "2026-11-03",
+          "text": "TWDB said its portal shows 'yes' to both redaction questions by default, and that it updated the record to match ETLC's answers."
+        },
+        {
+          "date": "2026-11-18",
+          "text": "TWDB said it needs more time and expects the records to be ready by close of business Tue., Nov. 24."
+        },
+        {
+          "date": "2026-11-24",
+          "text": "TWDB completed the request on time at 3:22 PM and posted the records to its portal for download. ETLC has not reviewed them yet."
+        },
+        {
+          "date": "2026-11-25",
+          "text": "ETLC downloaded and read all 24 released files. TWDB produced no review, scoring or funding decision on the application."
+        }
+      ],
+      "waiting": "Nothing from TWDB. ETLC follow-up questions pending.",
+      "found": [
+        "The City asked for a $21 million Water Supply and Infrastructure Grant. Council approved Resolution 2026-0010 on July 21, 2026, 5-0.",
+        "The main project is to rehab or redrill nine existing wells that the application says were 'initially drilled for industrial use' and 'have never been used for potable drinking water,' with a combined 4,590 acre-feet a year.",
+        "The City's water rights affidavit lists the nine wells with their Pineywoods permit numbers. Those permits add up to about 4,590.7 acre-feet a year (ETLC's math)."
+      ],
+      "clock": {
+        "start": "2026-11-02",
+        "kind": "legal",
+        "start_note": "TWDB logged the request",
+        "certified": "2026-11-24"
+      }
+    },
+    {
       "agency": "City of Lufkin",
-      "number": "",
-      "filed": "2026-10-30",
-      "status": "Request sent",
-      "state": "waiting",
-      "asked": "Water supply agreements, letters of intent, rate quotes and correspondence with Amp Z, EPG Champion, HyperDataGrid, Long Leaf Generating, WattBridge or 1606 Corp; records discussing which water source would serve a data center or power plant at the former mill or near Lake Kurth; and the City's rates for selling raw or reclaimed water to industry. Covers Sept. 25, 2026 to the present.",
+      "number": "CRR-2026-360",
+      "filed": "2026-11-02",
+      "status": "Closed: records released Nov. 17; City confirmed in writing Nov. 18 that nothing was withheld",
+      "state": "done",
+      "asked": "Any water supply agreement, letter of intent, term sheet or rate quote with Amp Z, EPG Champion, HyperDataGrid, Long Leaf Generating, WattBridge or 1606 Corp; records on which water source would serve the former paper mill site; and rates for selling raw or reclaimed water to industry.",
       "events": [
         {
           "date": "2026-10-30",
-          "text": "Request emailed to the City's public information address."
+          "text": "Request emailed to the City."
+        },
+        {
+          "date": "2026-11-02",
+          "text": "The City logged it as CRR-2026-360."
+        },
+        {
+          "date": "2026-11-02",
+          "text": "ETLC asked the City to correct its redaction answers in the portal, which showed them reversed. The City corrected them the same day."
+        },
+        {
+          "date": "2026-11-17",
+          "text": "The City marked the request complete and released six records: Kevin Gee's Sept. 2025 emails with Amp Z, his Sept. 25, 2025 water availability letter, the Nov. 2025 support letters signed by Mayor Hicks and Mayor Pro Tem Robert Shankle, and the City's water rate ordinance. All are dated 2025 except the ordinance; none fall in the requested period of Sept. 25, 2026 to the present."
+        },
+        {
+          "date": "2026-11-18",
+          "text": "ETLC asked the City in writing to confirm whether any records exist from Sept. 25, 2026 to the present, whether any records were found on which water source would serve the site, and whether the City has any policy for selling reclaimed water."
+        },
+        {
+          "date": "2026-11-18",
+          "text": "The City (Johna Childers) answered in writing: no responsive records were found from Sept. 25, 2026 to the present; no responsive records were found on which water source would serve the former paper mill site; the only reclaimed-water information is in the City's Water Conservation Plan, provided earlier; and no records were withheld."
         }
       ],
-      "waiting": "The City's response or cost estimate.",
-      "clock": {
-        "start": "2026-10-30",
-        "kind": "legal",
-        "start_note": "the request was sent"
-      },
+      "waiting": "",
       "found": [
-        "Nothing yet."
-      ]
+        "The six records the City released are from Sept. and Nov. 2025. The City says it found nothing responsive from Sept. 25, 2026 to the present.",
+        "For the request's date range, the City says it found no records on which water source would serve a data center or power plant at the former paper mill site. (Kevin Gee's Sept. 25, 2025 water availability letter, released in this request, predates that range.)",
+        "The City says it has no reclaimed-water rate or policy beyond its Water Conservation Plan."
+      ],
+      "clock": {
+        "start": "2026-11-02",
+        "kind": "legal",
+        "start_note": "the City logged the request"
+      }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-362",
+      "filed": "2026-11-02",
+      "status": "At the Attorney General (City missed its 10-day deadline); partial release Nov. 19; ETLC comments filed Nov. 19",
+      "state": "ag",
+      "asked": "Records about the water terms of the City's 2009 purchase of the mill's water system, and water billed to the mill property.",
+      "events": [
+        {
+          "date": "2026-10-30",
+          "text": "Asked as a follow-up to CRR-2026-315."
+        },
+        {
+          "date": "2026-11-02",
+          "text": "The City treated it as a new request, CRR-2026-362."
+        },
+        {
+          "date": "2026-11-18",
+          "text": "ETLC wrote that the 10-business-day mark passed Nov. 17 and asked for a written ready date under Gov't Code 552.221(d). The City's reply addressed only CRR-2026-397."
+        },
+        {
+          "date": "2026-11-19",
+          "text": "The City asked the Attorney General for a ruling to withhold parts of a water consumption history report, citing Government Code 552.1331 (advanced meter data). In its letter, the City acknowledged it did not request a ruling within the 10-business-day deadline. The City said the rest of the records are ready once an $18 balance is paid, due by Dec. 4."
+        },
+        {
+          "date": "2026-11-19",
+          "text": "ETLC paid the $18 balance in cash at the City Secretary's Office (receipt no. 19513). The invoice billed one hour of staff time at $15 an hour plus a 20% overhead charge."
+        },
+        {
+          "date": "2026-11-19",
+          "text": "The City released the records it isn't withholding to the request portal after the $18 payment. It called this a partial release; the parts of the water consumption report it wants to withhold are still with the Attorney General."
+        },
+        {
+          "date": "2026-11-19",
+          "text": "ETLC filed written comments with the Attorney General under Government Code 552.304 (Texas.gov Request ID 66489184): the City's own portal shows it received the request Nov. 2, not Nov. 17, so its request for a ruling was late and the information is presumed public; and the law the City cites covers only data the advanced meter collected (installed March 6, 2012). ETLC sent the City a copy the same evening, as the law requires."
+        },
+        {
+          "date": "2026-11-20",
+          "text": "The City sent the Attorney General a correction: it received the request on Nov. 2, 2026, and its deadline to ask for a ruling was Nov. 17. Its Nov. 19 letter had listed Nov. 17 as the date it received the request."
+        },
+        {
+          "date": "2026-11-19",
+          "text": "ETLC wrote the City listing the files received in the Nov. 19 release and asked for the parts of the water consumption report not under review, the other requested items or a written statement that none exist, and older billing records."
+        }
+      ],
+      "waiting": "Waiting for the Attorney General's ruling on the water consumption report.",
+      "found": [],
+      "clock": {
+        "start": "2026-11-02",
+        "kind": "legal",
+        "start_note": "the City logged the request",
+        "ag_requested": "2026-11-19"
+      }
+    },
+    {
+      "agency": "Pineywoods Groundwater Conservation District",
+      "number": "",
+      "filed": "2026-11-02",
+      "status": "Open: waiting for records",
+      "state": "waiting",
+      "asked": "District permit and transfer records for the water wells on the former Southland Paper Mill property.",
+      "events": [
+        {
+          "date": "2026-11-02",
+          "text": "Request emailed to the District's general manager."
+        },
+        {
+          "date": "2026-11-03",
+          "text": "The District said it may send these records sooner because it recently emailed the Lufkin permit information to another party. ETLC asked who received it and on what date."
+        },
+        {
+          "date": "2026-11-10",
+          "text": "ETLC included this request in its Nov. 10 past-due notice and again asked who the District had already sent the Lufkin permit information to, and when."
+        },
+        {
+          "date": "2026-11-10",
+          "text": "No records arrived by Nov. 9. ETLC sent a written past-due notice asking for everything ready by end of day Nov. 13, and for anything not ready, a written date and hour under Gov't Code 552.221. The District replied the same day that it will send as much as it can by Nov. 13 and say when to expect the rest. ETLC confirmed it will expect the records by Nov. 13 and asked the District to confirm the notice was shared with its Board."
+        },
+        {
+          "date": "2026-11-10",
+          "text": "ETLC asked a second time who received the Lufkin permit records and when. The District's reply did not answer."
+        },
+        {
+          "date": "2026-11-10",
+          "text": "The District said it has shared ETLC's past-due notice with its Board of Directors."
+        },
+        {
+          "date": "2026-11-10",
+          "text": "The District said the Lufkin permit records went to someone at the city, and that it will say who later this week."
+        },
+        {
+          "date": "2026-11-18",
+          "text": "ETLC wrote that no records or written date had arrived after the District's Nov. 10 promise to send what it could by Nov. 13. ETLC set a final date of Nov. 25 to send the records or certify a date and hour for each, and said it will file a complaint under Gov't Code 552.3215 if neither arrives."
+        },
+        {
+          "date": "2026-11-19",
+          "text": "The District said it sent the Lufkin well permits to the City on Oct. 13, 2026. ETLC asked the City for that transmittal the same day. The permits themselves still haven't been sent to ETLC."
+        }
+      ],
+      "waiting": "The permit records, and an answer on who already received them and when.",
+      "found": [],
+      "clock": {
+        "start": "2026-11-02",
+        "kind": "legal",
+        "start_note": "ETLC emailed the request"
+      }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-397",
+      "filed": "2026-11-02",
+      "status": "Partly answered Nov. 18; follow-up sent the same day",
+      "state": "partial",
+      "asked": "The posted meeting notices for the Planning and Zoning Commission meetings of Feb. 9 and Feb. 23, 2026, including records showing when and where each was posted.",
+      "events": [
+        {
+          "date": "2026-11-02",
+          "text": "Request emailed to the City Secretary with the CRR-2026-348 follow-up."
+        },
+        {
+          "date": "2026-11-15",
+          "text": "The City said it found this Nov. 2 request in its spam folder, entered it as CRR-2026-397, and would have the records to ETLC this week."
+        },
+        {
+          "date": "2026-11-18",
+          "text": "ETLC asked for a written ready date under Gov't Code 552.221(d). The same afternoon the City marked the request completed in its records portal, but no files were posted there. ETLC asked the City to send the records or state in writing that none exist."
+        },
+        {
+          "date": "2026-11-18",
+          "text": "After ETLC's follow-up, the City posted two documents in the portal: the meeting notices for the Feb. 9 and Feb. 23, 2026 P&Z meetings."
+        },
+        {
+          "date": "2026-11-18",
+          "text": "ETLC asked for the Feb. 9 notice as it was actually posted, any record of when and where each notice was posted (such as website posting times), or a written statement that no such record exists."
+        },
+        {
+          "date": "2026-11-18",
+          "text": "The City marked the request completed and posted two notices: a signed notice for the Feb. 23, 2026 Planning and Zoning meeting, and a typed, unsigned copy of the Feb. 9 notice created Nov. 17, 2026."
+        },
+        {
+          "date": "2026-11-18",
+          "text": "ETLC asked in writing for the Feb. 9 notice as actually posted and for any record of the date, time and place each notice was posted."
+        }
+      ],
+      "waiting": "Waiting for the Feb. 9 notice as posted and any posting record, or a written statement that none exists.",
+      "found": [
+        "Both notices certify they were posted six days ahead: Feb. 3 for the Feb. 9 meeting and Feb. 17 for the Feb. 23 meeting.",
+        "The Feb. 9 notice the City released is a typed file with no signature; its file data shows it was created Nov. 17, 2026, rather than scanned from the notice as posted. The Feb. 23 notice is a scanned page.",
+        "The City provided no other record of when or where either notice was posted."
+      ],
+      "clock": {
+        "start": "2026-11-18",
+        "kind": "expected",
+        "start_note": "ETLC's Nov. 18 follow-up asking for the Feb. 9 notice as posted and any posting record. The City first answered Nov. 18, one business day after the 10-business-day mark (Nov. 17)."
+      }
+    },
+    {
+      "agency": "Pineywoods Groundwater Conservation District",
+      "number": "",
+      "filed": "2026-11-10",
+      "status": "Open: waiting for records",
+      "state": "waiting",
+      "asked": "Records of the Nov. 9, 2026 board meeting: both posted agendas and when each was posted; the rulemaking notice; minutes; the full recording; the vote record and how each director voted; the adopted rule text; sign-in sheets and written comments; communications with Pitman Farms or its consultants about the Rule 5.15 amendments or Pitman's well permits since Jan. 1, 2026; and Pitman's permit applications and hydrogeological report.",
+      "events": [
+        {
+          "date": "2026-11-10",
+          "text": "Request emailed to the District's general manager."
+        },
+        {
+          "date": "2026-11-10",
+          "text": "The District replied that it will advise a date when it expects to provide the records."
+        }
+      ],
+      "waiting": "Waiting for the District to release records.",
+      "found": [],
+      "clock": {
+        "start": "2026-11-10",
+        "kind": "legal",
+        "start_note": "ETLC emailed the request"
+      }
+    },
+    {
+      "agency": "Pineywoods Groundwater Conservation District",
+      "number": "",
+      "filed": "2026-11-11",
+      "status": "Open: waiting for records",
+      "state": "waiting",
+      "asked": "Modeling and analysis records the Board considered for its Nov. 9, 2026 discussion of regional groundwater planning, and any record of the District's position for the Nov. 18, 2026 regional planning meeting.",
+      "events": [
+        {
+          "date": "2026-11-11",
+          "text": "Request emailed to the District's general manager."
+        }
+      ],
+      "waiting": "Waiting for the District to release records.",
+      "found": [],
+      "clock": {
+        "start": "2026-11-11",
+        "kind": "legal",
+        "start_note": "ETLC emailed the request"
+      }
+    },
+    {
+      "agency": "Pineywoods Groundwater Conservation District",
+      "number": "",
+      "filed": "2026-11-18",
+      "status": "Open: waiting for records",
+      "state": "waiting",
+      "asked": "The Board's 2026 terms document; conflict-of-interest and recusal records since Jan. 1, 2025; and District communications since Jan. 1, 2025 with data center companies about water.",
+      "waiting": "Waiting for the District to release records or certify a date.",
+      "found": [],
+      "events": [
+        {
+          "date": "2026-11-18",
+          "text": "Request emailed to the District's general manager."
+        }
+      ],
+      "clock": {
+        "start": "2026-11-19",
+        "kind": "legal",
+        "start_note": "receipt on Nov. 19 (emailed Nov. 18 at 5:28 PM, after business hours)"
+      }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-403",
+      "filed": "2026-11-18",
+      "status": "Open: waiting for records",
+      "state": "waiting",
+      "asked": "Records of the City's 2009 purchase of the former mill property and its water system.",
+      "waiting": "Waiting for the City to release records.",
+      "found": [],
+      "events": [
+        {
+          "date": "2026-11-18",
+          "text": "Request emailed to the City Secretary."
+        },
+        {
+          "date": "2026-11-19",
+          "text": "The City logged the request as CRR-2026-403."
+        }
+      ],
+      "clock": {
+        "start": "2026-11-19",
+        "kind": "legal",
+        "start_note": "receipt on Nov. 19 (emailed Nov. 18 at 6:04 PM, after business hours; the City logged it Nov. 19)"
+      }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-372",
+      "filed": "2026-11-04",
+      "status": "Records released Nov. 10 and Nov. 16; ETLC asked for missing items",
+      "state": "partial",
+      "asked": "Employment records for the City Manager.",
+      "found": [],
+      "events": [
+        {
+          "date": "2026-11-04",
+          "text": "Request emailed to the City Secretary."
+        },
+        {
+          "date": "2026-11-06",
+          "text": "The City logged the request as CRR-2026-372."
+        },
+        {
+          "date": "2026-11-10",
+          "text": "The City released a first set of records."
+        },
+        {
+          "date": "2026-11-16",
+          "text": "The City released more records."
+        },
+        {
+          "date": "2026-11-17",
+          "text": "The City marked the request complete."
+        },
+        {
+          "date": "2026-11-19",
+          "text": "ETLC asked the City to search again for the 2018 job posting and selection records, and for the offer letter, the signed acceptance and any interim City Manager record."
+        }
+      ],
+      "clock": {
+        "start": "2026-11-19",
+        "kind": "expected",
+        "start_note": "ETLC's Nov. 19 follow-up asking the City to search again (the City answered the original request on time, Nov. 17)"
+      }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "",
+      "filed": "2026-11-19",
+      "status": "Open: waiting for records",
+      "state": "waiting",
+      "asked": "A transmittal from the Pineywoods Groundwater Conservation District to the City, with attachments, and any record discussing it.",
+      "waiting": "Waiting for the City to assign a request number and release records.",
+      "found": [],
+      "events": [
+        {
+          "date": "2026-11-19",
+          "text": "Request emailed to the City Secretary."
+        }
+      ],
+      "clock": {
+        "start": "2026-11-19",
+        "kind": "legal",
+        "start_note": "ETLC emailed the request"
+      }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "",
+      "filed": "2026-11-19",
+      "status": "Open: waiting for records",
+      "state": "waiting",
+      "asked": "Pay records for the City Manager since Aug. 2, 2022, and related Council records.",
+      "waiting": "Waiting for the City to assign a request number and release records.",
+      "found": [],
+      "events": [
+        {
+          "date": "2026-11-19",
+          "text": "Request emailed to the City Secretary with the CRR-2026-372 follow-up. ETLC tried the City's online minutes archive first; it failed three times that afternoon."
+        }
+      ],
+      "clock": {
+        "start": "2026-11-19",
+        "kind": "legal",
+        "start_note": "ETLC emailed the request"
+      }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-366",
+      "filed": "2026-11-03",
+      "state": "waiting",
+      "status": "Revised estimate Nov. 20: $328.14 ($164.07 deposit); ETLC's answer due within 10 business days",
+      "asked": "The City's software, technology and vendor contracts since Jan. 1, 2021.",
+      "events": [
+        {
+          "date": "2026-11-03",
+          "text": "Request emailed to the City Secretary."
+        },
+        {
+          "date": "2026-11-04",
+          "text": "The City logged the request as CRR-2026-366."
+        },
+        {
+          "date": "2026-11-19",
+          "text": "The City sent a cost estimate of $464.94 (25.83 hours of staff time at $15 an hour plus 20% overhead) and asked for a $232.47 deposit within 10 business days, by Dec. 4. The estimate includes 1.5 hours of City Secretary time for \"review and redaction.\""
+        },
+        {
+          "date": "2026-11-19",
+          "text": "ETLC answered the cost estimate in writing the same evening (Gov't Code 552.2615(b)): it modified the request to take records the City already keeps electronically and a vendor payment history instead of scanned paper invoices, asked the City to drop the 1.5 hours of \"review\" time (1 TAC 70.3(d)(3) bars charging for deciding what to withhold), and asked for a public-interest fee waiver under 552.267. ETLC asked for a revised estimate."
+        },
+        {
+          "date": "2026-11-20",
+          "text": "The City sent a revised estimate of $328.14 and asked for a $164.07 deposit within 10 business days. It said staff found about 55 contracts that may be responsive and would print payment histories for about 51 vendors instead of copying paper invoices."
+        }
+      ],
+      "found": [],
+      "documents": [],
+      "waiting": "ETLC's decision on the revised estimate.",
+      "clock": {
+        "kind": "legal",
+        "start_note": "the City logged the request Nov. 4; it answered with a cost estimate Nov. 19, and the clock restarts when the deposit is paid (Gov't Code 552.263(e))",
+        "estimate_sent": "2026-11-19",
+        "ours": [
+          {
+            "what": "answer the CRR-2026-366 cost estimate (pay the $232.47 deposit, narrow the request, or challenge the charges; the City set Dec. 4)",
+            "from": "2026-11-18",
+            "rule": "10bd",
+            "done": true
+          }
+        ]
+      }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-413",
+      "filed": "2026-11-23",
+      "status": "No records or ruling request as of Dec. 15",
+      "state": "waiting",
+      "asked": "Mayor Mark Hicks's emails about the Amp Z / EPG data center project from July 1, 2025 on, including messages sent from or received at his company address (mark@hicks-co.com); the City's requests asking him to search; a list of his City-account sent mail on the project; and the records retention schedule that applies.",
+      "events": [
+        {
+          "date": "2026-11-23",
+          "text": "Request emailed to the City Secretary, with a copy to the City's public information address."
+        },
+        {
+          "date": "2026-11-24",
+          "text": "The City logged this request as CRR-2026-413 (received Nov. 24) and asked ETLC to answer two yes/no questions on redactions."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "As of Dec. 15 we had received no records and no notice that the City asked the Attorney General for a ruling."
+        }
+      ],
+      "waiting": "The City's records, or a copy of any request to the Attorney General. ETLC asked for them by Dec. 11.",
+      "found": [],
+      "clock": {
+        "start": "2026-11-24",
+        "kind": "legal",
+        "start_note": "receipt on Nov. 24 (emailed Nov. 23 at 10:21 PM, after business hours)"
+      }
+    },
+    {
+      "agency": "Pineywoods Groundwater Conservation District",
+      "number": "",
+      "filed": "2026-11-19",
+      "status": "Waiting on the District",
+      "state": "waiting",
+      "asked": "Production and water-use reports for City of Lufkin wells.",
+      "events": [
+        {
+          "date": "2026-11-19",
+          "text": "Request emailed to the District's general manager, with a copy to District staff."
+        }
+      ],
+      "waiting": "The District's response.",
+      "found": [],
+      "clock": {
+        "start": "2026-11-19",
+        "kind": "legal",
+        "start_note": "ETLC emailed the request"
+      }
+    },
+    {
+      "agency": "Pineywoods Groundwater Conservation District",
+      "number": "",
+      "filed": "2026-11-25",
+      "status": "Waiting on the District",
+      "state": "waiting",
+      "asked": "Correspondence between the District and its hydrogeologic consultant about the Pitman Family Farms well permit applications since Sept. 1, 2026, and any report the consultant gave the District on them.",
+      "events": [
+        {
+          "date": "2026-11-25",
+          "text": "Request emailed to the District's general manager at 2:17 PM, asking for the records by Fri., Dec. 11, 2026 (10 business days, with the District closed Nov. 26–27)."
+        }
+      ],
+      "waiting": "The District's response, due Dec. 11.",
+      "found": [],
+      "clock": {
+        "start": "2026-11-25",
+        "kind": "legal",
+        "start_note": "ETLC emailed the request"
+      }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-425",
+      "filed": "2026-12-02",
+      "state": "partial",
+      "status": "Ordinance and time statement released Dec. 14; effective date still asked",
+      "asked": "A copy of Ordinance No. 5176, the City's public information time-limit ordinance given final approval Dec. 1, as adopted, with its effective date, and ETLC's running time statement under Government Code Section 552.275.",
+      "events": [
+        {
+          "date": "2026-12-02",
+          "text": "Request emailed to the City Secretary."
+        },
+        {
+          "date": "2026-12-03",
+          "text": "The City logged it as CRR-2026-425."
+        },
+        {
+          "date": "2026-12-14",
+          "text": "The City completed the request: Ordinance No. 5176 and the time statement."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "ETLC asked the City Secretary for the ordinance's effective date, the one part still open."
+        }
+      ],
+      "waiting": "The ordinance's effective date.",
+      "found": [],
+      "clock": {
+        "start": "2026-12-02",
+        "kind": "legal",
+        "start_note": "ETLC emailed the request during business hours"
+      }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-426",
+      "filed": "2026-12-02",
+      "state": "done",
+      "status": "Released Dec. 14; the City answered our follow-up Dec. 16",
+      "asked": "The City's existing records of how much water each City well pumped, by month, from Jan. 1, 2023 to the present, for 24 City wells numbered from 3 to 34.",
+      "events": [
+        {
+          "date": "2026-12-02",
+          "text": "Request emailed to the City Secretary after business hours."
+        },
+        {
+          "date": "2026-12-03",
+          "text": "The City logged it as CRR-2026-426."
+        },
+        {
+          "date": "2026-12-14",
+          "text": "The City completed the request and released its well pumping logs."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "ETLC asked the City about nine City wells that don't appear in the logs."
+        },
+        {
+          "date": "2026-12-16",
+          "text": "The City answered that the nine wells are out of service and it has no records for them."
+        }
+      ],
+      "waiting": "",
+      "found": [
+        "The logs show how much groundwater Lufkin pumps and which wells do the work. Nine of the City wells named in the request don't appear in them. The full story is at pineywoodsledger.com/lufkin-wells."
+      ],
+      "clock": {
+        "start": "2026-12-03",
+        "kind": "legal",
+        "start_note": "receipt on Dec. 3 (emailed Dec. 2 after business hours)"
+      }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-435",
+      "filed": "2026-12-06",
+      "state": "waiting",
+      "status": "Open: answer asked by Dec. 21",
+      "asked": "Records about electric service and operations at the former Southland paper mill site.",
+      "events": [
+        {
+          "date": "2026-12-06",
+          "text": "Request emailed to the City Secretary and the public information address on a Sunday."
+        },
+        {
+          "date": "2026-12-10",
+          "text": "The City logged it as CRR-2026-435. It counts the request date as Dec. 7."
+        }
+      ],
+      "waiting": "The records.",
+      "found": [],
+      "clock": {
+        "start": "2026-12-07",
+        "kind": "legal",
+        "start_note": "receipt on Mon. Dec. 7 (emailed Sunday, Dec. 6); the City agrees on Dec. 7"
+      }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-440",
+      "filed": "2026-12-13",
+      "state": "waiting",
+      "status": "Open: waiting for records",
+      "asked": "Pump settings and water levels for the City of Lufkin's wells.",
+      "events": [
+        {
+          "date": "2026-12-13",
+          "text": "Request emailed to the City's public information address on a Sunday."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "The City logged it as CRR-2026-440. ETLC answered the City's redaction questions the same day."
+        }
+      ],
+      "waiting": "The records.",
+      "found": [],
+      "clock": {
+        "start": "2026-12-14",
+        "kind": "legal",
+        "start_note": "receipt on Mon. Dec. 14 (emailed Sunday, Dec. 13)"
+      }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-441",
+      "filed": "2026-12-14",
+      "state": "waiting",
+      "status": "Open: waiting for records",
+      "asked": "City limits and annexation records for the former Southland paper mill property.",
+      "events": [
+        {
+          "date": "2026-12-14",
+          "text": "Request emailed to the City Secretary."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "The City logged it as CRR-2026-441. ETLC answered the City's redaction questions the same day."
+        }
+      ],
+      "waiting": "The records.",
+      "found": [],
+      "clock": {
+        "start": "2026-12-14",
+        "kind": "legal",
+        "start_note": "ETLC emailed the request during business hours"
+      }
+    },
+    {
+      "agency": "Angelina County",
+      "number": "",
+      "filed": "2026-11-30",
+      "state": "ag",
+      "status": "At the Attorney General: the County is asking to withhold the records",
+      "asked": "HyperDataGrid's corrected tax abatement application for its Ben Dunn Road site, with attachments; any transmittal and record of when the County received it; and correspondence about correcting or refiling the application since March 1, 2026.",
+      "events": [
+        {
+          "date": "2026-11-30",
+          "text": "Request emailed to the County's public information officer, with the County Judge's and County Attorney's offices copied."
+        },
+        {
+          "date": "2026-12-01",
+          "text": "Commissioner Jeffrey: he has none of the items."
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Judge Wright wrote that his office found the application, related documents and communications, but believes they are confidential or excepted, and is asking the Attorney General for a decision."
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Commissioner Berry: nothing responsive."
+        }
+      ],
+      "waiting": "The Attorney General's ruling.",
+      "found": [],
+      "clock": {
+        "start": "2026-11-30",
+        "kind": "legal",
+        "start_note": "ETLC emailed the request during business hours",
+        "ag_requested": "2026-12-03"
+      }
+    },
+    {
+      "agency": "Angelina County Appraisal District",
+      "number": "",
+      "filed": "2026-12-06",
+      "state": "waiting",
+      "status": "Open: answer asked by Dec. 21",
+      "asked": "Public appraisal roll information for business accounts at the former Southland paper mill property, tax years 2025 and 2026.",
+      "events": [
+        {
+          "date": "2026-12-06",
+          "text": "Request emailed to the appraisal district on a Sunday."
+        }
+      ],
+      "waiting": "The records.",
+      "found": [],
+      "clock": {
+        "start": "2026-12-07",
+        "kind": "legal",
+        "start_note": "receipt on Mon. Dec. 7 (emailed Sunday, Dec. 6)"
+      }
+    },
+    {
+      "agency": "City of Corsicana",
+      "number": "",
+      "filed": "2026-12-08",
+      "state": "waiting",
+      "status": "Open: received Dec. 9",
+      "asked": "Tax abatement compliance records for a large data center project in Corsicana.",
+      "events": [
+        {
+          "date": "2026-12-08",
+          "text": "Request emailed to the City after business hours."
+        },
+        {
+          "date": "2026-12-09",
+          "text": "The City Secretary confirmed the City received it."
+        }
+      ],
+      "waiting": "The records.",
+      "found": [],
+      "clock": {
+        "start": "2026-12-09",
+        "kind": "legal",
+        "start_note": "receipt on Dec. 9 (emailed Dec. 8 after business hours)"
+      }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-447",
+      "filed": "2026-12-15",
+      "state": "waiting",
+      "status": "Open: waiting for an answer",
+      "asked": "Whether the nine existing wells that the City's July 2026 state water grant application lists by Pineywoods permit number are the same nine City wells missing from the CRR-2026-426 logs, and any record that matches City well numbers to Pineywoods permit numbers.",
+      "events": [
+        {
+          "date": "2026-12-15",
+          "text": "ETLC emailed the question to the City Secretary, following up on CRR-2026-426."
+        },
+        {
+          "date": "2026-12-16",
+          "text": "The City logged it as a public information request, CRR-2026-447. ETLC answered the City's redaction questions the same day."
+        }
+      ],
+      "waiting": "The City's answer or the record.",
+      "found": [],
+      "clock": {
+        "start": "2026-12-15",
+        "kind": "legal",
+        "start_note": "ETLC emailed the question during business hours"
+      }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-450",
+      "filed": "2026-12-16",
+      "state": "waiting",
+      "status": "Open: waiting for records",
+      "asked": "The approved minutes of the Jan. 6, Feb. 17 and March 3, 2026 City Council meetings, or the agenda packets that hold them. The three packets linked on the City's website wouldn't open for us.",
+      "events": [
+        {
+          "date": "2026-12-16",
+          "text": "ETLC emailed the City Secretary that three posted Council agenda packets wouldn't open and asked for the minutes in them."
+        },
+        {
+          "date": "2026-12-16",
+          "text": "The City Secretary wrote that the links opened for her and offered to log it as a public information request. That evening the City logged it as CRR-2026-450."
+        }
+      ],
+      "waiting": "The three sets of minutes.",
+      "found": [],
+      "clock": {
+        "start": "2026-12-16",
+        "kind": "legal",
+        "start_note": "ETLC emailed the request during business hours"
+      }
+    },
+    {
+      "agency": "Texas Attorney General",
+      "number": "R035719-121426",
+      "filed": "2026-12-14",
+      "state": "waiting",
+      "status": "Open: received Dec. 14",
+      "asked": "The letters the Attorney General's office sent in September and October 2026 asking data center operators or developers to report their water use, limited to any in Nacogdoches or Angelina County; the entries for those two counties on any list used to choose who got the letters; and any written responses from recipients in those counties.",
+      "events": [
+        {
+          "date": "2026-12-14",
+          "text": "Request filed through the Attorney General's Public Records Center, which logged it as received that day."
+        }
+      ],
+      "waiting": "The records.",
+      "found": [],
+      "clock": {
+        "start": "2026-12-14",
+        "kind": "legal",
+        "start_note": "the Attorney General's office logged it as received Dec. 14"
+      }
+    },
+    {
+      "agency": "USDA Food Safety and Inspection Service",
+      "number": "2027-FSIS-01768-F",
+      "filed": "2026-12-04",
+      "state": "waiting",
+      "status": "Open: federal Freedom of Information Act request, being processed",
+      "asked": "Under the federal Freedom of Information Act: records of any application for federal inspection of the planned Pitman Family Farms poultry plant near Lake Nacogdoches.",
+      "events": [
+        {
+          "date": "2026-12-04",
+          "text": "Request emailed to the agency's FOIA office, with its Dallas District Manager copied. The agency acknowledged it the same day and assigned it 2027-FSIS-01768-F."
+        },
+        {
+          "date": "2026-12-07",
+          "text": "The agency's FOIA staff asked for the names of the plants. ETLC explained the plant hasn't been built yet."
+        },
+        {
+          "date": "2026-12-08",
+          "text": "The agency said it will process the request as submitted."
+        }
+      ],
+      "waiting": "The records, or a written answer that none exist.",
+      "found": []
     }
   ]
 }
